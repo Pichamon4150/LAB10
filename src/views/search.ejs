@@ -1,0 +1,15 @@
+<h1>Search Results</h1>
+
+<ul>
+  <% if (books.length === 0) { %>
+    <p>No books found</p>
+  <% } else { %>
+    <% books.forEach(book => { %>
+      <li>
+        <%= book.name %> - <%= book.price %> บาท
+      </li>
+    <% }) %>
+  <% } %>
+</ul>
+
+<a href="/">Back</a>
